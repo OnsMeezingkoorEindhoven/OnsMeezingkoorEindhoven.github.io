@@ -1,9 +1,5 @@
 ## Aankomende optredens
 
-20 november 2026: 14.30 - 16.15 uur, Archipel Berkenstaete, Son
-
-17 december 2026: 14.00 - 16.00, Senioren Vereniging, Waalre
-
 14 januari 2027: 14.00 - 16.00 uur, Vitalis Wissenhaege, Eindhoven
 
 30 januari 2027: 14.30 - 16.15 uur, Archipel Eerdbrand, Son
@@ -12,12 +8,14 @@
 
 15 augustus 2027: 14.00 - 16.00, Societeit Andromeda, Eindhoven
 
+22 oktober 2027: 14.00 - 15.45 uur, Archipel Berkenstaete, Son
 
 
+### Kerstconcerten 2026
 
-### Kerstconcert 2026
+17 december 2026: 14.00 - 16.00, Senioren Vereniging, Waalre
 
-23 december 2026 · 14.30 - 16.15 uur, Sint Annaklooster Antonius te Acht
+23 december 2026 · 14.30 - 16.15 uur, Sint Annaklooster Antonius, Acht
 
 
 
@@ -28,6 +26,9 @@ Pas daarna titel, datum, locatie en tekst aan.
 -->
 
 ## Afgelopen optredens
+
+20 november 2026: 14.30 - 16.15 uur, Archipel Berkenstaete, Son
+
 21 oktober 2026: Archipel Andromeda, Eindhoven
 
 7 september 2026: Wooninc Plus Vitalis Wilgenhof, Eindhoven
